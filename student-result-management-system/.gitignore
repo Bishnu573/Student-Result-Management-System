@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local student records (do not commit personal data)
+data/students.json
+data/students.tmp
+
+# Generated CSV exports may contain personal data
+student_results.csv
+
+# Editor / OS
+.vscode/
+.DS_Store
+Thumbs.db
